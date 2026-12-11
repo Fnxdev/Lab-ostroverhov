@@ -21,7 +21,7 @@ def process_command(command, words, chars):
         print("Введите Команду: <команда>")
 
     elif command.startswith("add"):
-        text = command[4:].strip()
+        text = command[3:].strip()
 
         words += count_words(text)
         chars += count_chars(text, False)
