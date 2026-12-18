@@ -55,7 +55,6 @@ def count_words(words):
 
 def process_command(command, words):
     running = True
-
     if command == "":
         print("Введите команду: <команда>")
 
